@@ -1,0 +1,8 @@
+SUMMARY OF FINDINGS
+-------------------
+1. Speed: for the 1M-record job, serverless takes 11.2s vs 125.0s on one server (parallel scaling).
+2. Small jobs: server is faster for 1K records (serverless pays a cold-start delay).
+3. Spiky college year: serverless costs $40.40 vs $364.42 for an always-on server.
+4. Break-even: server becomes cheaper above ~7.3 billion records/month (steady, heavy load).
+5. Recommendation: serverless for admissions/exam/result spikes; a server (or hybrid) only if
+   the college runs constant, very large processing all month.

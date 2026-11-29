@@ -1,0 +1,9 @@
+Factor,Serverless,Server-based
+Setup effort,Low (upload function),"Medium (provision, install)"
+Maintenance / patching,Provider handles it,Admin must patch / update
+Scaling,"Automatic, parallel",Manual (add servers)
+Monitoring,Built-in logs,Admin sets up tools
+Idle cost,None (pay per use),Paid 24x7
+Startup delay,Cold start ~0.25s,None (always running)
+Cost predictability,Varies with usage,Fixed monthly bill
+Best for,Spiky / occasional workloads,Steady heavy workloads

@@ -1,0 +1,9 @@
+Test Case,Input,Expected Output,Actual Output,Status
+Row count of generated data,n=1000,1000 rows,1000 rows,Pass
+Cleaning removes nulls,1000 rows with ~1% missing marks,0 nulls after dropna,0 nulls,Pass
+Both architectures give identical results,100K records,Results equal,Equal,Pass
+Costs are never negative,all workloads,cost >= 0,min=0.00000144,Pass
+Serverless cost grows with workload,1K -> 1M records,increasing,increasing,Pass
+Server time grows with workload,1K -> 1M records,increasing,increasing,Pass
+Serverless faster on largest job,1M records,serverless time < server time,11.2s vs 125.0s,Pass
+Break-even point exists,10M-40B records/month,a break-even value,7.34 billion,Pass
